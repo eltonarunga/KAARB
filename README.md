@@ -77,3 +77,13 @@ The application is separated from Kazira, its transcript pages are registered as
 The lockfile is synchronized with `package.json` and browser smoke tests cover the landing page, navigation and transcript routes.
 
 Remaining release-hardening work: broaden browser functional QA beyond the smoke tests, and restore the CI audit gate to `--audit-level=high` once a patched `picomatch` is released (the current advisory affects build tooling only).
+
+
+## Benchmark editions
+
+- **Q4 2026 — K-AARB v2.1 (December 2026):** a new 12-problem edition covering work and dignity, education and knowledge, agriculture and food sovereignty, AI governance, equity, language and epistemic sovereignty, climate and AI infrastructure, Utu and belonging, healthcare, AI sovereignty, democracy and epistemic warfare, and the Kenyan AI paradox.
+  - Application route: [Q4 2026 benchmark](https://kaarb.vercel.app/#/q4-2026)
+  - Question data: `data/kaarbQ4ExamData.ts`
+  - Edition notes: `docs/benchmarks/K-AARB-v2.1-Q4-2026.md`
+
+Earlier Q3 2026 and Q1/Q2 editions remain available on the original exam page.

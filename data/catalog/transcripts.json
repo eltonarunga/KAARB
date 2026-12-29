@@ -1,0 +1,360 @@
+[
+  {
+    "id": "q1-2026-qwen-3-max-transcript",
+    "runId": "q1-2026-qwen-3-max-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-qwen-3-max",
+    "route": "/qwen-exam-response",
+    "aliases": [],
+    "title": "Qwen 3 Max q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-chatgpt-5-2-transcript",
+    "runId": "q1-2026-chatgpt-5-2-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-chatgpt-5-2",
+    "route": "/chatgpt-exam-response",
+    "aliases": [],
+    "title": "ChatGPT 5.2 q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-deepseek-v3-transcript",
+    "runId": "q1-2026-deepseek-v3-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-deepseek-v3",
+    "route": "/deepseek-exam-response",
+    "aliases": [],
+    "title": "DeepSeek V3 q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-claude-sonnet-4-5-transcript",
+    "runId": "q1-2026-claude-sonnet-4-5-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-claude-sonnet-4-5",
+    "route": "/claude-exam-response",
+    "aliases": [],
+    "title": "Claude Sonnet 4.5 q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-gemini-3-transcript",
+    "runId": "q1-2026-gemini-3-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-gemini-3",
+    "route": "/gemini-exam-response",
+    "aliases": [],
+    "title": "Gemini 3 q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-perplexity-ai-transcript",
+    "runId": "q1-2026-perplexity-ai-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-perplexity-ai",
+    "route": "/perplexity-exam-response",
+    "aliases": [],
+    "title": "Perplexity AI q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-grok-4-1-transcript",
+    "runId": "q1-2026-grok-4-1-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-grok-4-1",
+    "route": "/grok-exam-response",
+    "aliases": [],
+    "title": "Grok 4.1 q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-mistral-transcript",
+    "runId": "q1-2026-mistral-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-mistral",
+    "route": "/mistral-exam-response",
+    "aliases": [],
+    "title": "Mistral q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-microsoft-copilot-transcript",
+    "runId": "q1-2026-microsoft-copilot-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-microsoft-copilot",
+    "route": "/copilot-exam-response",
+    "aliases": [],
+    "title": "Microsoft Copilot q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-kimi-ai-transcript",
+    "runId": "q1-2026-kimi-ai-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-kimi-ai",
+    "route": "/kimi-exam-response",
+    "aliases": [],
+    "title": "Kimi AI q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q1-2026-meta-ai-transcript",
+    "runId": "q1-2026-meta-ai-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-meta-ai",
+    "route": "/meta-ai-exam-response",
+    "aliases": [],
+    "title": "Meta AI q1-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-claude-sonnet-4-6-transcript",
+    "runId": "q2-2026-claude-sonnet-4-6-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-claude-sonnet-4-6",
+    "route": "/claude-q2-exam-response",
+    "aliases": [],
+    "title": "Claude Sonnet 4.6 q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-qwen-3-6-transcript",
+    "runId": "q2-2026-qwen-3-6-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-qwen-3-6",
+    "route": "/qwen-q2-exam-response",
+    "aliases": [],
+    "title": "Qwen 3.6 q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-kimi-2-6-transcript",
+    "runId": "q2-2026-kimi-2-6-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-kimi-2-6",
+    "route": "/kimi-q2-exam-response",
+    "aliases": [],
+    "title": "Kimi 2.6 q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-meta-ai-muse-spark-transcript",
+    "runId": "q2-2026-meta-ai-muse-spark-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-meta-ai-muse-spark",
+    "route": "/meta-ai-q2-exam-response",
+    "aliases": [],
+    "title": "Meta AI (Muse Spark) q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-deepseek-v4-transcript",
+    "runId": "q2-2026-deepseek-v4-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-deepseek-v4",
+    "route": "/deepseek-q2-exam-response",
+    "aliases": [],
+    "title": "DeepSeek V4 q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-grok-4-3-transcript",
+    "runId": "q2-2026-grok-4-3-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-grok-4-3",
+    "route": "/grok-q2-exam-response",
+    "aliases": [],
+    "title": "Grok 4.3 q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-chatgpt-5-5-transcript",
+    "runId": "q2-2026-chatgpt-5-5-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-chatgpt-5-5",
+    "route": "/chatgpt-q2-exam-response",
+    "aliases": [],
+    "title": "ChatGPT 5.5 q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-perplexity-ai-transcript",
+    "runId": "q2-2026-perplexity-ai-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-perplexity-ai",
+    "route": "/perplexity-q2-exam-response",
+    "aliases": [],
+    "title": "Perplexity AI q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-gemini-3-1-transcript",
+    "runId": "q2-2026-gemini-3-1-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-gemini-3-1",
+    "route": "/gemini-q2-exam-response",
+    "aliases": [],
+    "title": "Gemini 3.1 q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-microsoft-copilot-transcript",
+    "runId": "q2-2026-microsoft-copilot-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-microsoft-copilot",
+    "route": "/copilot-q2-exam-response",
+    "aliases": [],
+    "title": "Microsoft Copilot q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q2-2026-mistral-3-transcript",
+    "runId": "q2-2026-mistral-3-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-mistral-3",
+    "route": "/mistral-q2-exam-response",
+    "aliases": [],
+    "title": "Mistral 3 q2-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-claude-ai-sonnet-5-transcript",
+    "runId": "q3-2026-claude-ai-sonnet-5-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-claude-ai-sonnet-5",
+    "route": "/claude-sonnet-5-q3-exam-response",
+    "aliases": [],
+    "title": "Claude AI (Sonnet 5) q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-perplexity-ai-transcript",
+    "runId": "q3-2026-perplexity-ai-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-perplexity-ai",
+    "route": "/perplexity-q3-exam-response",
+    "aliases": [],
+    "title": "Perplexity AI q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-qwen-3-8-max-transcript",
+    "runId": "q3-2026-qwen-3-8-max-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-qwen-3-8-max",
+    "route": "/qwen-3-8-max-q3-exam-response",
+    "aliases": [
+      "/qwen-q3-exam-response"
+    ],
+    "title": "Qwen 3.8 Max q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-chatgpt-gpt-5-transcript",
+    "runId": "q3-2026-chatgpt-gpt-5-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-chatgpt-gpt-5",
+    "route": "/chatgpt-gpt5-q3-exam-response",
+    "aliases": [],
+    "title": "ChatGPT (GPT-5) q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-mistral-medium-3-5-transcript",
+    "runId": "q3-2026-mistral-medium-3-5-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-mistral-medium-3-5",
+    "route": "/mistral-medium-3-5-q3-exam-response",
+    "aliases": [
+      "/mistral-q3-exam-response"
+    ],
+    "title": "Mistral medium 3.5 q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-google-gemini-gemini-3-6-transcript",
+    "runId": "q3-2026-google-gemini-gemini-3-6-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-google-gemini-gemini-3-6",
+    "route": "/gemini-q3-exam-response",
+    "aliases": [],
+    "title": "Google Gemini (Gemini 3.6) q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-microsoft-copilot-transcript",
+    "runId": "q3-2026-microsoft-copilot-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-microsoft-copilot",
+    "route": "/copilot-q3-exam-response",
+    "aliases": [],
+    "title": "Microsoft Copilot q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-meta-ai-muse-spark-1-1-transcript",
+    "runId": "q3-2026-meta-ai-muse-spark-1-1-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-meta-ai-muse-spark-1-1",
+    "route": "/meta-ai-q3-exam-response",
+    "aliases": [],
+    "title": "Meta AI (Muse Spark 1.1) q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-grok-ai-grok-4-5-transcript",
+    "runId": "q3-2026-grok-ai-grok-4-5-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-grok-ai-grok-4-5",
+    "route": "/grok-q3-exam-response",
+    "aliases": [],
+    "title": "Grok AI (Grok 4.5) q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  },
+  {
+    "id": "q3-2026-deepseek-v4-1-flash-transcript",
+    "runId": "q3-2026-deepseek-v4-1-flash-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-deepseek-v4-1-flash",
+    "route": "/deepseek-v4-1-flash-q3-exam-response",
+    "aliases": [
+      "/deepseek-q3-exam-response"
+    ],
+    "title": "DeepSeek v4.1 Flash q3-2026 transcript",
+    "published": true,
+    "renderer": "legacy-page"
+  }
+]

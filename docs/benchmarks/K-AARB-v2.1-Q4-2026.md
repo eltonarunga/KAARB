@@ -9,7 +9,8 @@
 
 This is the Q4 2026 benchmark edition, comprising twelve problems and a final integrative question. The full question text, contextual assumptions, formal tasks and benchmark constraints are maintained in the application data source:
 
-- `data/kaarbQ4ExamData.ts`
+- `data/catalog/problems.json` (Q4 records, edition `q4-2026`)
+- Adapter used by the exam page: `data/kaarbQ4ExamData.ts`
 - Interactive edition: [Q4 2026 benchmark](https://kaarb.vercel.app/#/q4-2026)
 
 ## Benchmark instructions

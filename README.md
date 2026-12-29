@@ -30,11 +30,12 @@ npm run dev
 
 ```bash
 npm run typecheck
+npm run validate:data
 npm run build
 npm run test:e2e
 ```
 
-GitHub Actions runs `npm ci`, a security audit, the TypeScript check, the Vite production build and the Playwright browser smoke tests on pushes and pull requests targeting `main`. A separate workflow keeps `package-lock.json` synchronized with `package.json`.
+GitHub Actions runs `npm ci`, a security audit, the TypeScript check, catalog validation, the Vite production build and the Playwright browser smoke tests on pushes and pull requests targeting `main`. A separate workflow keeps `package-lock.json` synchronized with `package.json`.
 
 ## Main routes
 
@@ -62,7 +63,11 @@ App.tsx
 components/
   common/
 data/
+  catalog/
+  schema/
+docs/
 pages/
+scripts/
 index.html
 index.tsx
 index.css
@@ -83,7 +88,8 @@ Remaining release-hardening work: broaden browser functional QA beyond the smoke
 
 - **Q4 2026 — K-AARB v2.1 (December 2026):** a new 12-problem edition covering work and dignity, education and knowledge, agriculture and food sovereignty, AI governance, equity, language and epistemic sovereignty, climate and AI infrastructure, Utu and belonging, healthcare, AI sovereignty, democracy and epistemic warfare, and the Kenyan AI paradox.
   - Application route: [Q4 2026 benchmark](https://kaarb.vercel.app/#/q4-2026)
-  - Question data: `data/kaarbQ4ExamData.ts`
+  - Question data: `data/catalog/problems.json` (adapter: `data/kaarbQ4ExamData.ts`)
   - Edition notes: `docs/benchmarks/K-AARB-v2.1-Q4-2026.md`
+  - Data model: `docs/data-model.md`
 
 Earlier Q3 2026 and Q1/Q2 editions remain available on the original exam page.

@@ -35,6 +35,8 @@ jobs:
         run: npm run test:api
       - name: Build production bundle
         run: npm run build
+      - name: Confirm bundled API artifact exists
+        run: test -f api/index.js
       - name: Install Chromium for browser tests
         run: npx playwright install --with-deps chromium
       - name: Run browser smoke tests

@@ -53,11 +53,16 @@ export const getRubric = (rubricId: string): Rubric => {
   return rubric;
 };
 
-export const getPublishedScoresForEdition = (editionId: string): Score[] =>
-  loadCatalog()
-    .scores.filter((score) => score.editionId === editionId)
+export const getPublishedScoresForEdition = (editionId: string): Score[] => {
+  const catalog = loadCatalog();
+  const publishedRunIds = new Set(
+    catalog.runs.filter((run) => run.editionId === editionId && run.status === 'published').map((run) => run.id)
+  );
+  return catalog.scores
+    .filter((score) => score.editionId === editionId && publishedRunIds.has(score.runId))
     .slice()
     .sort((a, b) => (a.rank ?? Number.MAX_SAFE_INTEGER) - (b.rank ?? Number.MAX_SAFE_INTEGER));
+};
 
 export const getTranscriptForRun = (runId: string): Transcript | undefined =>
   loadCatalog().transcripts.find((transcript) => transcript.runId === runId);

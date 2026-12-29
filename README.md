@@ -6,7 +6,7 @@
 
 K-AARB is a standalone benchmark product. It is separate from Kazira's corporate website and runtime. Kazira may link to K-AARB as an independent product.
 
-The current application is a static React/Vite frontend. It presents benchmark questions, scoring criteria, model results, and published response transcripts. It does not run AI models or execute model inference in the browser.
+The current application is a React/Vite frontend with a minimal read-only JSON API and a pending-submission intake. It presents benchmark questions, scoring criteria, model results, and published response transcripts. It does not run AI models or execute model inference in the browser.
 
 ## Technology
 
@@ -31,6 +31,7 @@ npm run dev
 ```bash
 npm run typecheck
 npm run validate:data
+npm run test:api
 npm run build
 npm run test:e2e
 ```

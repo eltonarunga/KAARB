@@ -5,6 +5,7 @@ import ScrollToTop from './components/common/ScrollToTop';
 
 const KenyaFinalAIExam = lazy(() => import('./pages/KenyaFinalAIExam'));
 const Q4Exam = lazy(() => import('./pages/Q4Exam'));
+const SubmitResponse = lazy(() => import('./pages/SubmitResponse'));
 const AIModelResults = lazy(() => import('./pages/AIModelResults'));
 const ClaudeExamResponse = lazy(() => import('./pages/ClaudeExamResponse'));
 const ClaudeQ2ExamResponse = lazy(() => import('./pages/ClaudeQ2ExamResponse'));
@@ -56,6 +57,7 @@ const App = () => (
             <a href="#/kenya-ai-exam" className="hover:text-slate-950">The Exam</a>
             <a href="#/ai-model-results" className="hover:text-slate-950">Model Results</a>
             <a href="#/q4-2026" className="hover:text-slate-950">Q4 2026</a>
+            <a href="#/submit" className="hover:text-slate-950">Submit</a>
           </nav>
         </div>
       </header>
@@ -66,6 +68,7 @@ const App = () => (
               <Route path="/" element={<KenyaFinalAIExam />} />
               <Route path="/kenya-ai-exam" element={<KenyaFinalAIExam />} />
               <Route path="/q4-2026" element={<Q4Exam />} />
+              <Route path="/submit" element={<SubmitResponse />} />
               <Route path="/ai-model-results" element={<AIModelResults />} />
               <Route path="/claude-exam-response" element={<ClaudeExamResponse />} />
               <Route path="/claude-q2-exam-response" element={<ClaudeQ2ExamResponse />} />

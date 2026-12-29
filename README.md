@@ -36,14 +36,18 @@ npm run build
 npm run test:e2e
 ```
 
-GitHub Actions runs `npm ci`, a security audit, the TypeScript check, catalog validation, the Vite production build and the Playwright browser smoke tests on pushes and pull requests targeting `main`. A separate workflow keeps `package-lock.json` synchronized with `package.json`.
+Copy `.env.example` when configuring storage or the optional Gemini helper. See `docs/backend.md` and `docs/data-model.md`.
+
+GitHub Actions runs `npm ci`, a security audit, the TypeScript check, catalog validation, API tests, the Vite production build and the Playwright browser smoke tests on pushes and pull requests targeting `main`. A separate workflow keeps `package-lock.json` synchronized with `package.json`.
 
 ## Main routes
 
-- `/` — benchmark landing / exam
-- `/kenya-ai-exam` — Kenya AI exam
-- `/ai-model-results` — model results and comparisons
-- `/*-exam-response` — published model response pages
+- `/` and `/kenya-ai-exam`: benchmark landing / exam
+- `/q4-2026`: Q4 2026 edition
+- `/ai-model-results`: model results and comparisons
+- `/submit`: Q4 submission dry-run form
+- `/*-exam-response`: published model response pages
+- `/api/health` and `/api/v1/*`: read-only catalog API and pending submission intake
 
 The route configuration also preserves selected legacy transcript aliases. Unknown routes return visitors to the benchmark home page.
 

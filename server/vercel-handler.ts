@@ -1,7 +1,7 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { handleApiRequest } from '../server/router';
-import { readClientIp } from '../server/http';
-import { loadServerConfig } from '../server/config';
+import { handleApiRequest } from './router';
+import { readClientIp } from './http';
+import { loadServerConfig } from './config';
 
 export const config = {
   api: {
@@ -34,6 +34,15 @@ const headerMap = (req: IncomingMessage): Record<string, string | undefined> => 
   return headers;
 };
 
+const requestPath = (req: IncomingMessage): string => {
+  const url = new URL(req.url || '/', 'http://localhost');
+  const rewritten = url.searchParams.get('path');
+  if (url.pathname === '/api' && rewritten) {
+    return `/api/${rewritten.replace(/^\/+/, '')}`;
+  }
+  return url.pathname;
+};
+
 export default async function handler(req: IncomingMessage, res: ServerResponse): Promise<void> {
   const serverConfig = loadServerConfig();
   const url = new URL(req.url || '/', 'http://localhost');
@@ -46,11 +55,11 @@ export default async function handler(req: IncomingMessage, res: ServerResponse)
         : null;
     const result = await handleApiRequest({
       method: req.method || 'GET',
-      path: url.pathname,
+      path: requestPath(req),
       query: Object.fromEntries(url.searchParams.entries()),
       headers,
       body,
-      ip: readClientIp(headers, req.socket.remoteAddress || 'unknown')
+      ip: readClientIp(headers, req.socket?.remoteAddress || 'unknown')
     });
     res.statusCode = result.status;
     for (const [key, value] of Object.entries(result.headers)) {

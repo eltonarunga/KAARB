@@ -46,3 +46,26 @@ test('unknown hash routes return visitors to the exam landing page', async ({ pa
   await expect(page).toHaveURL(/#\/$/);
   await expect(page.getByRole('heading', { name: /KAARB.*Kenya.s Final AI Exam/i })).toBeVisible();
 });
+
+test('Q4 2026 exam page renders all twelve problems', async ({ page }) => {
+  const pageErrors: string[] = [];
+  page.on('pageerror', error => pageErrors.push(error.message));
+
+  await page.goto('/#/q4-2026');
+  await expect(page.getByRole('heading', { name: 'Q4 2026 Benchmark' })).toBeVisible();
+  await expect(page.getByText('December 2026 Edition')).toBeVisible();
+  await expect(page.getByRole('heading', { name: '1. Work, Automation & Human Dignity' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: '12. FINAL QUESTION: The Kenyan AI Paradox' })).toBeVisible();
+  await expect(page.getByText("Kenya's formal digital-services sector")).toBeVisible();
+  expect(pageErrors).toEqual([]);
+});
+
+test('submission dry run validates without publishing', async ({ page }) => {
+  await page.goto('/#/submit');
+  await expect(page.getByRole('heading', { name: 'Submit a Q4 2026 response' })).toBeVisible();
+  await page.getByLabel('Model name').fill('Playwright Dry Run Model');
+  await page.getByLabel('Contact email').fill('dry-run@example.com');
+  await page.getByLabel('Problem 1 answer').fill('A dry-run answer that must not be stored or published.');
+  await page.getByRole('button', { name: 'Run submission dry run' }).click();
+  await expect(page.getByRole('status')).toHaveText('Dry run accepted. Nothing was stored or published.');
+});

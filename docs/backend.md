@@ -44,4 +44,6 @@ Gemini through Google AI Studio is optional and off unless `KAARB_PREGRADE_ENABL
 npm run dev:api
 ```
 
-The Vite dev server proxies `/api` to `http://127.0.0.1:3001`.
+The Vite dev server proxies `/api` to `http://127.0.0.1:3001`. Playwright starts both servers for the Q4 exam smoke test and the submission dry run.
+
+Copy `.env.example` for the supported environment variables. Do not commit a filled `.env` file.

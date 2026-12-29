@@ -59,7 +59,7 @@ export default async function handler(req: IncomingMessage, res: ServerResponse)
       query: Object.fromEntries(url.searchParams.entries()),
       headers,
       body,
-      ip: readClientIp(headers, req.socket.remoteAddress || 'unknown')
+      ip: readClientIp(headers, req.socket?.remoteAddress || 'unknown')
     });
     res.statusCode = result.status;
     for (const [key, value] of Object.entries(result.headers)) {

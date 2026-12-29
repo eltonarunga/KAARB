@@ -3198,7 +3198,7 @@ async function handler(req, res) {
       query: Object.fromEntries(url.searchParams.entries()),
       headers,
       body,
-      ip: readClientIp(headers, req.socket.remoteAddress || "unknown")
+      ip: readClientIp(headers, req.socket?.remoteAddress || "unknown")
     });
     res.statusCode = result.status;
     for (const [key, value] of Object.entries(result.headers)) {

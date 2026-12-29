@@ -31,6 +31,8 @@ jobs:
         run: npm run typecheck
       - name: Validate benchmark catalog
         run: npm run validate:data
+      - name: Run API tests
+        run: npm run test:api
       - name: Build production bundle
         run: npm run build
       - name: Install Chromium for browser tests

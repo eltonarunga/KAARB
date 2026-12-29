@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "catalogId": "kaarb-catalog",
+  "title": "Kenya AI Alignment & Reasoning Benchmark",
+  "description": "Published K-AARB editions, problems, rubrics, models, runs, scores and transcript index. The site does not run models.",
+  "currentEditionId": "q4-2026",
+  "publishedEditionIds": [
+    "q1-2026",
+    "q2-2026",
+    "q3-2026",
+    "q4-2026"
+  ]
+}

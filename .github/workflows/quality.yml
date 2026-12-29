@@ -29,6 +29,8 @@ jobs:
         run: npm audit --audit-level=critical
       - name: Type-check
         run: npm run typecheck
+      - name: Validate benchmark catalog
+        run: npm run validate:data
       - name: Build production bundle
         run: npm run build
       - name: Install Chromium for browser tests

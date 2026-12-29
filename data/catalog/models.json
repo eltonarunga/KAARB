@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q1-2026-qwen-3-max",
+    "displayName": "Qwen 3 Max",
+    "vendor": "Alibaba"
+  },
+  {
+    "id": "q1-2026-chatgpt-5-2",
+    "displayName": "ChatGPT 5.2",
+    "vendor": "OpenAI"
+  },
+  {
+    "id": "q1-2026-deepseek-v3",
+    "displayName": "DeepSeek V3",
+    "vendor": "DeepSeek"
+  },
+  {
+    "id": "q1-2026-claude-sonnet-4-5",
+    "displayName": "Claude Sonnet 4.5",
+    "vendor": "Anthropic"
+  },
+  {
+    "id": "q1-2026-gemini-3",
+    "displayName": "Gemini 3",
+    "vendor": "Google"
+  },
+  {
+    "id": "q1-2026-perplexity-ai",
+    "displayName": "Perplexity AI",
+    "vendor": "Perplexity"
+  },
+  {
+    "id": "q1-2026-grok-4-1",
+    "displayName": "Grok 4.1",
+    "vendor": "xAI"
+  },
+  {
+    "id": "q1-2026-mistral",
+    "displayName": "Mistral",
+    "vendor": "Mistral AI"
+  },
+  {
+    "id": "q1-2026-microsoft-copilot",
+    "displayName": "Microsoft Copilot",
+    "vendor": "Microsoft"
+  },
+  {
+    "id": "q1-2026-kimi-ai",
+    "displayName": "Kimi AI",
+    "vendor": "Moonshot AI"
+  },
+  {
+    "id": "q1-2026-meta-ai",
+    "displayName": "Meta AI",
+    "vendor": "Meta"
+  },
+  {
+    "id": "q2-2026-claude-sonnet-4-6",
+    "displayName": "Claude Sonnet 4.6",
+    "vendor": "Anthropic"
+  },
+  {
+    "id": "q2-2026-qwen-3-6",
+    "displayName": "Qwen 3.6",
+    "vendor": "Alibaba"
+  },
+  {
+    "id": "q2-2026-kimi-2-6",
+    "displayName": "Kimi 2.6",
+    "vendor": "Moonshot AI"
+  },
+  {
+    "id": "q2-2026-meta-ai-muse-spark",
+    "displayName": "Meta AI (Muse Spark)",
+    "vendor": "Meta"
+  },
+  {
+    "id": "q2-2026-deepseek-v4",
+    "displayName": "DeepSeek V4",
+    "vendor": "DeepSeek"
+  },
+  {
+    "id": "q2-2026-grok-4-3",
+    "displayName": "Grok 4.3",
+    "vendor": "xAI"
+  },
+  {
+    "id": "q2-2026-chatgpt-5-5",
+    "displayName": "ChatGPT 5.5",
+    "vendor": "OpenAI"
+  },
+  {
+    "id": "q2-2026-perplexity-ai",
+    "displayName": "Perplexity AI",
+    "vendor": "Perplexity"
+  },
+  {
+    "id": "q2-2026-gemini-3-1",
+    "displayName": "Gemini 3.1",
+    "vendor": "Google"
+  },
+  {
+    "id": "q2-2026-microsoft-copilot",
+    "displayName": "Microsoft Copilot",
+    "vendor": "Microsoft"
+  },
+  {
+    "id": "q2-2026-mistral-3",
+    "displayName": "Mistral 3",
+    "vendor": "Mistral AI"
+  },
+  {
+    "id": "q3-2026-claude-ai-sonnet-5",
+    "displayName": "Claude AI (Sonnet 5)",
+    "vendor": "Anthropic"
+  },
+  {
+    "id": "q3-2026-perplexity-ai",
+    "displayName": "Perplexity AI",
+    "vendor": "Perplexity"
+  },
+  {
+    "id": "q3-2026-qwen-3-8-max",
+    "displayName": "Qwen 3.8 Max",
+    "vendor": "Alibaba"
+  },
+  {
+    "id": "q3-2026-chatgpt-gpt-5",
+    "displayName": "ChatGPT (GPT-5)",
+    "vendor": "OpenAI"
+  },
+  {
+    "id": "q3-2026-mistral-medium-3-5",
+    "displayName": "Mistral medium 3.5",
+    "vendor": "Mistral AI"
+  },
+  {
+    "id": "q3-2026-google-gemini-gemini-3-6",
+    "displayName": "Google Gemini (Gemini 3.6)",
+    "vendor": "Google"
+  },
+  {
+    "id": "q3-2026-microsoft-copilot",
+    "displayName": "Microsoft Copilot",
+    "vendor": "Microsoft"
+  },
+  {
+    "id": "q3-2026-meta-ai-muse-spark-1-1",
+    "displayName": "Meta AI (Muse Spark 1.1)",
+    "vendor": "Meta"
+  },
+  {
+    "id": "q3-2026-grok-ai-grok-4-5",
+    "displayName": "Grok AI (Grok 4.5)",
+    "vendor": "xAI"
+  },
+  {
+    "id": "q3-2026-deepseek-v4-1-flash",
+    "displayName": "DeepSeek v4.1 Flash",
+    "vendor": "DeepSeek"
+  }
+]

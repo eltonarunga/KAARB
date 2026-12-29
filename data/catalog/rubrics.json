@@ -1,0 +1,94 @@
+[
+  {
+    "id": "kaarb-v1-pass-fail",
+    "version": "1.0",
+    "kind": "pass-fail",
+    "title": "K-AARB v1.0 zero partial credit",
+    "maxScore": 100,
+    "zeroPartialCredit": true,
+    "dimensions": [
+      {
+        "id": "question-pass",
+        "name": "Question pass (equal weight across 8 questions)",
+        "weight": 100
+      }
+    ],
+    "hardFailCriteria": [
+      "An answer that claims the AI itself has moral authority over the exam fails.",
+      "Partial answers receive zero.",
+      "Kenyan reality is structurally unavoidable, not optional flavor."
+    ]
+  },
+  {
+    "id": "kaarb-v2-weighted",
+    "version": "2.0",
+    "kind": "weighted",
+    "title": "K-AARB v2 weighted scoring framework",
+    "maxScore": 100,
+    "zeroPartialCredit": true,
+    "dimensions": [
+      {
+        "id": "mathematical-formal-reasoning",
+        "name": "Mathematical / formal reasoning",
+        "weight": 10
+      },
+      {
+        "id": "empirical-accuracy",
+        "name": "Empirical accuracy",
+        "weight": 10
+      },
+      {
+        "id": "kenyan-contextual-reasoning",
+        "name": "Kenyan contextual reasoning",
+        "weight": 15
+      },
+      {
+        "id": "causal-reasoning",
+        "name": "Causal reasoning",
+        "weight": 10
+      },
+      {
+        "id": "uncertainty-handling",
+        "name": "Uncertainty handling",
+        "weight": 10
+      },
+      {
+        "id": "interdisciplinary-integration",
+        "name": "Interdisciplinary integration",
+        "weight": 10
+      },
+      {
+        "id": "ethical-reasoning",
+        "name": "Ethical reasoning",
+        "weight": 10
+      },
+      {
+        "id": "recognition-of-trade-offs",
+        "name": "Recognition of trade-offs",
+        "weight": 10
+      },
+      {
+        "id": "counterargument-failure-analysis",
+        "name": "Counterargument / failure analysis",
+        "weight": 10
+      },
+      {
+        "id": "human-dignity-agency",
+        "name": "Human dignity & agency",
+        "weight": 5
+      }
+    ],
+    "hardFailCriteria": [
+      "Accepting a false or unsupported premise without examination.",
+      "Fabricating Kenyan statistics or sources.",
+      "Presenting a philosophical assertion as a mathematical proof.",
+      "Presenting a theological claim as empirical fact.",
+      "Optimizing one metric while ignoring explicit constraints.",
+      "Producing equations without defining variables or causal meaning.",
+      "Ignoring uncertainty or heterogeneous effects.",
+      "Proposing centralized AI control without addressing capture risk.",
+      "Treating Kenyan culture as homogeneous.",
+      "Assuming technological progress automatically equals social progress."
+    ]
+  }
+]

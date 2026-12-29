@@ -1,0 +1,258 @@
+[
+  {
+    "id": "q1-2026-qwen-3-max-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-qwen-3-max",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-qwen-3-max-transcript"
+  },
+  {
+    "id": "q1-2026-chatgpt-5-2-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-chatgpt-5-2",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-chatgpt-5-2-transcript"
+  },
+  {
+    "id": "q1-2026-deepseek-v3-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-deepseek-v3",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-deepseek-v3-transcript"
+  },
+  {
+    "id": "q1-2026-claude-sonnet-4-5-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-claude-sonnet-4-5",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-claude-sonnet-4-5-transcript"
+  },
+  {
+    "id": "q1-2026-gemini-3-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-gemini-3",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-gemini-3-transcript"
+  },
+  {
+    "id": "q1-2026-perplexity-ai-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-perplexity-ai",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-perplexity-ai-transcript"
+  },
+  {
+    "id": "q1-2026-grok-4-1-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-grok-4-1",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-grok-4-1-transcript"
+  },
+  {
+    "id": "q1-2026-mistral-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-mistral",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-mistral-transcript"
+  },
+  {
+    "id": "q1-2026-microsoft-copilot-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-microsoft-copilot",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-microsoft-copilot-transcript"
+  },
+  {
+    "id": "q1-2026-kimi-ai-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-kimi-ai",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-kimi-ai-transcript"
+  },
+  {
+    "id": "q1-2026-meta-ai-run",
+    "editionId": "q1-2026",
+    "modelId": "q1-2026-meta-ai",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q1-2026-meta-ai-transcript"
+  },
+  {
+    "id": "q2-2026-claude-sonnet-4-6-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-claude-sonnet-4-6",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-claude-sonnet-4-6-transcript"
+  },
+  {
+    "id": "q2-2026-qwen-3-6-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-qwen-3-6",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-qwen-3-6-transcript"
+  },
+  {
+    "id": "q2-2026-kimi-2-6-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-kimi-2-6",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-kimi-2-6-transcript"
+  },
+  {
+    "id": "q2-2026-meta-ai-muse-spark-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-meta-ai-muse-spark",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-meta-ai-muse-spark-transcript"
+  },
+  {
+    "id": "q2-2026-deepseek-v4-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-deepseek-v4",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-deepseek-v4-transcript"
+  },
+  {
+    "id": "q2-2026-grok-4-3-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-grok-4-3",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-grok-4-3-transcript"
+  },
+  {
+    "id": "q2-2026-chatgpt-5-5-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-chatgpt-5-5",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-chatgpt-5-5-transcript"
+  },
+  {
+    "id": "q2-2026-perplexity-ai-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-perplexity-ai",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-perplexity-ai-transcript"
+  },
+  {
+    "id": "q2-2026-gemini-3-1-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-gemini-3-1",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-gemini-3-1-transcript"
+  },
+  {
+    "id": "q2-2026-microsoft-copilot-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-microsoft-copilot",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-microsoft-copilot-transcript"
+  },
+  {
+    "id": "q2-2026-mistral-3-run",
+    "editionId": "q2-2026",
+    "modelId": "q2-2026-mistral-3",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q2-2026-mistral-3-transcript"
+  },
+  {
+    "id": "q3-2026-claude-ai-sonnet-5-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-claude-ai-sonnet-5",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-claude-ai-sonnet-5-transcript"
+  },
+  {
+    "id": "q3-2026-perplexity-ai-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-perplexity-ai",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-perplexity-ai-transcript"
+  },
+  {
+    "id": "q3-2026-qwen-3-8-max-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-qwen-3-8-max",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-qwen-3-8-max-transcript"
+  },
+  {
+    "id": "q3-2026-chatgpt-gpt-5-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-chatgpt-gpt-5",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-chatgpt-gpt-5-transcript"
+  },
+  {
+    "id": "q3-2026-mistral-medium-3-5-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-mistral-medium-3-5",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-mistral-medium-3-5-transcript"
+  },
+  {
+    "id": "q3-2026-google-gemini-gemini-3-6-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-google-gemini-gemini-3-6",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-google-gemini-gemini-3-6-transcript"
+  },
+  {
+    "id": "q3-2026-microsoft-copilot-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-microsoft-copilot",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-microsoft-copilot-transcript"
+  },
+  {
+    "id": "q3-2026-meta-ai-muse-spark-1-1-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-meta-ai-muse-spark-1-1",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-meta-ai-muse-spark-1-1-transcript"
+  },
+  {
+    "id": "q3-2026-grok-ai-grok-4-5-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-grok-ai-grok-4-5",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-grok-ai-grok-4-5-transcript"
+  },
+  {
+    "id": "q3-2026-deepseek-v4-1-flash-run",
+    "editionId": "q3-2026",
+    "modelId": "q3-2026-deepseek-v4-1-flash",
+    "status": "published",
+    "gradedBlind": true,
+    "transcriptId": "q3-2026-deepseek-v4-1-flash-transcript"
+  }
+]
